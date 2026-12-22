@@ -1,0 +1,34 @@
+Execution tests on a made-up file (no numbers kept). Run: python3 test/run_tests.py --full
+made-up file carries the mark on its first line: passed
+01_panel.py finishes (pooled winsorizing): passed
+panel is balanced, 32 firms x 34 weeks: passed
+6 pre-beta, 13 intermediate, 15 post-full weeks: passed
+event weeks run from -6 to 27: passed
+01_panel.py finishes (winsorizing firm): passed
+01_panel.py finishes (winsorizing none): passed
+winsorized weekly lines never exceed unwinsorized ones: passed
+empty firm-week: zero merges, missing revert rate, panel still balanced: passed
+02_did.py finishes: passed
+Table 12 has 8 cells (2 panels x 4 outcomes): passed
+fixed-effects coefficient equals the 2x2 difference of means (balanced outcomes, both panels): passed
+observations: 1,088 in panel a and 672 in panel b for merges: passed
+planted merges effect inside the 95% interval (panel b): passed
+percent change = coefficient over the eligible pre-beta mean: passed
+02_did.py --ss full: finishes, same coefficients: passed
+02_did.py --ss none: finishes, same coefficients: passed
+03_event.py finishes with 33 coefficients and no week -1: passed
+planted effect inside the 95% interval of most post-full weekly coefficients: passed
+04_bootstrap.py finishes (default 9,999 and 50,000 draws): passed
+bootstrap p-values lie in [0, 1]: passed
+bootstrap intervals hold the estimate: passed
+bootstrap interval holds the planted merges effect (panel b): passed
+bootstrap estimates equal Table 12 coefficients: passed
+placebo: requested number of distinct draws, Fisher p in [0, 1], estimate equals Table 12: passed
+bootstrap p-values equal a brute-force re-estimation, null at 0 and away from 0: passed
+comparison with R's fixest finishes: passed
+equal to R's fixest: coefficients: passed
+equal to R's fixest: default standard errors: passed
+equal to R's fixest: standard errors with --ss full: passed
+equal to R's fixest: R2: passed
+equal to R's fixest: within R2: passed
+equal to R's fixest: event study: passed

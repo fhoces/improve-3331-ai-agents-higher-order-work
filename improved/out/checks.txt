@@ -1,0 +1,36 @@
+Checks on printed values for census entry 3331 (no data; arithmetic, not a run of the chain).
+Source of the means: Table A21 (PDF page 69). Source of the coefficients: Table 12 (PDF page 31).
+Rounding bound: four printed means, each off by at most half a unit, so the difference is off by at most
+2 units of the printed means (0.2 for merges, lines and bugfix rate; 0.02 for revert rate).
+Match rule of the plan: within 4 percent in levels, same sign; a pair that misses 4 percent only because
+the printed means are rounded is marked so.
+
+Table 12a Merges, panel a, post beta (complete window): 2x2 of printed means 70.100; printed coefficient 70.09; gap +0.010 (0.0 percent); agrees (within 4 percent, same sign)
+Table 12b Merges, panel b, post full release: 2x2 of printed means 104.700; printed coefficient 104.69; gap +0.010 (0.0 percent); agrees (within 4 percent, same sign)
+Table 12a Lines Edited (K), panel a, post beta (complete window): 2x2 of printed means 14.800; printed coefficient 14.8; gap +0.000 (0.0 percent); agrees (within 4 percent, same sign)
+Table 12b Lines Edited (K), panel b, post full release: 2x2 of printed means 24.600; printed coefficient 24.61; gap -0.010 (0.0 percent); agrees (within 4 percent, same sign)
+Table 12a Revert Rate (%), panel a, post beta (complete window): 2x2 of printed means -0.070; printed coefficient -0.07; gap -0.000 (0.0 percent); agrees (within 4 percent, same sign)
+Table 12b Revert Rate (%), panel b, post full release: 2x2 of printed means -0.070; printed coefficient -0.08; gap +0.010 (12.5 percent); agrees within the rounding of the printed means (not within 4 percent)
+Table 12a Bugfix Rate (%), panel a, post beta (complete window): 2x2 of printed means -1.400; printed coefficient -1.41; gap +0.010 (0.7 percent); agrees (within 4 percent, same sign)
+Table 12b Bugfix Rate (%), panel b, post full release: 2x2 of printed means -2.400; printed coefficient -2.4; gap -0.000 (0.0 percent); agrees (within 4 percent, same sign)
+
+Table 12b column 1 percent change: 104.69 / 271.7 = 38.53 percent; printed 38.5 percent; agrees
+Text: 'weekly code merges were 39% higher' (PDF pp. 5 and 30): 38.53 rounds to 39; agrees
+Table 12a column 1 percent change: 70.09 / 271.7 = 25.80 percent; printed 25.8 percent
+Observations: 32 firms x 34 weeks = 1,088 (Table 12a, printed 1,088); 32 x 21 = 672 (Table 12b, printed 672); 21 = 6 pre-beta + 15 post-full weeks under the derived calendar
+t-statistic of Table 12b column 1: 104.69 / 25.54 = 4.10; Table A22 prints 4.10
+
+Calendar (derived, 6 pre-beta, 13 intermediate, 15 post-full weeks), merges:
+eligible, mean of the 28 weeks from the beta week on: 322.7 with 13 + 15 weeks, 326.7 with 12 + 16, 318.7 with 14 + 14; printed 322.7; agrees with 13 + 15 only
+baseline, mean of the 28 weeks from the beta week on: 245.2 with 13 + 15 weeks, 246.6 with 12 + 16, 243.8 with 14 + 14; printed 245.2; agrees with 13 + 15 only
+Total merges over 34 weeks from the printed means: 323,590 with 6 pre-beta weeks, 324,662 with 5, 322,519 with 7; printed 323,589 (PDF p. 15); rounding bound 54; agrees with 6 only
+
+Percent changes of Table 12 (coefficient over the pre-beta mean; revert rate with the three-decimal coefficients of Table A22):
+Table 12a Merges: 25.80; printed 25.8; agrees
+Table 12b Merges: 38.53; printed 38.5; agrees
+Table 12a Lines Edited (K): 29.31; printed 29.3; agrees
+Table 12b Lines Edited (K): 48.73; printed 48.7; agrees
+Table 12a Revert Rate (%): -6.92; printed -6.9; agrees
+Table 12b Revert Rate (%): -7.57; printed -7.6; agrees
+Table 12a Bugfix Rate (%): -13.56; printed -13.6; agrees
+Table 12b Bugfix Rate (%): -23.08; printed -23.1; agrees
