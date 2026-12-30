@@ -5,8 +5,8 @@
 | Study | AI Agents and Higher-Order Work (earlier title: "AI Agents, Productivity, and Higher-Order Thinking: Early Evidence From Software Development") |
 | Authors | Suproteem K. Sarkar, 2025 (first version November 6, 2025) |
 | Version used | Working paper of May 8, 2026, https://suproteem.cc/agents.pdf (79 pages, sha256 0c2825e06a26e74a2171ab26add3487ee9319f94351a0849c6e0b928be74df55) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code for the main result now exists, and it cannot be run without the platform company's data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code for the main result now exists, and it cannot be run without the platform company's data; mark "our code" |
 | Date | 18 December 2026 (searches, plan, code); 21 December 2026 (second check, this report) |
 | Done by | Opus 5.5 (claude-opus-5-5) for the plan and the first build; Opus 5.6 (claude-opus-5-6) for the checks and this report; under the census project's improvement protocol |
 | Cost | 5.84 dollars at API list prices: 4.12 for the plan, code and checks of 18 December and 1.72 for the second check. The plan estimated 3 to 9 dollars |
